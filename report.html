@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Regional revenue · TDS</title>
+  <style>
+    :root { color-scheme: dark; }
+    body { margin: 0; background: #111713; color: #eef2ec; font: 18px/1.6 Georgia, serif; }
+    main { max-width: 800px; margin: 60px auto; padding: 0 24px; }
+    h1 { font-size: clamp(40px, 7vw, 64px); line-height: 1.1; font-weight: 400; letter-spacing: -.04em; }
+    a { color: #c9f779; text-underline-offset: 5px; }
+    p, caption { color: #adb8ae; }
+    table { width: 100%; border-collapse: collapse; margin: 40px 0; font-variant-numeric: tabular-nums; }
+    caption { text-align: left; margin-bottom: 16px; }
+    th, td { padding: 18px 0; text-align: left; border-bottom: 1px solid #354237; }
+    th { color: #c9f779; font: 16px/1.6 'Courier New', monospace; }
+    th:last-child, td:last-child { text-align: right; }
+  </style>
+</head>
+<body>
+  <main>
+    <a href="./">TDS / Home</a>
+    <h1>Regional revenue.</h1>
+    <p>Revenue from the report dataset, ranked from largest to smallest.</p>
+    <table>
+      <caption>Revenue is the sum of quantity × price for each region.</caption>
+      <thead><tr><th scope="col">Region</th><th scope="col">Revenue</th></tr></thead>
+      <tbody>
+        <tr><td>East</td><td>2232</td></tr>
+        <tr><td>North</td><td>1032</td></tr>
+        <tr><td>West</td><td>812</td></tr>
+        <tr><td>South</td><td>592</td></tr>
+      </tbody>
+    </table>
+    <a href="report.json">Download the JSON report</a>
+  </main>
+</body>
+</html>
