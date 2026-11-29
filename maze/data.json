@@ -2,5 +2,7 @@
   "code": "tds-6cf73afdaa",
   "orders": 14,
   "revenue": 4059.0,
-  "top_item": "idli"
+  "top_item": "idli",
+  "version": 2,
+  "currency": "INR"
 }
